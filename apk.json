@@ -1,6 +1,14 @@
 {
     "TRUYỀN HÌNH": [
         {
+            "title": "Film4k",
+            "version": "1.1.15",
+            "packageName": "com.film4k.tv",
+            "description": "Đã tải lên bằng Tool CMS",
+            "icon": "https://img.icons8.com/color/512/android-os.png",
+            "downloadUrl": "https://github.com/thanhtv2026/ThanhADB/releases/download/Thanh/Tv_.Film4k._v1.1.15.apk"
+        },
+        {
             "title": "Kienplayer",
             "version": "1.2.5",
             "packageName": "com.kienplayer.tv",
