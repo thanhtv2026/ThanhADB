@@ -1,6 +1,14 @@
 {
     "TRUYỀN HÌNH": [
         {
+            "title": "Việt Xiaomi Store",
+            "version": "1.4.0",
+            "packageName": "com.vxm.store",
+            "description": "Đã tải lên bằng Tool CMS",
+            "icon": "https://img.icons8.com/color/512/android-os.png",
+            "downloadUrl": "https://github.com/thanhtv2026/ThanhADB/releases/download/Thanh/Store_.Vxm._v1.4.0.apk"
+        },
+        {
             "title": "AniBox",
             "version": "2.9.6.3",
             "packageName": "com.anibox.tv",
