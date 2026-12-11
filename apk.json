@@ -1,6 +1,14 @@
 {
     "TRUYỀN HÌNH": [
         {
+            "title": "LuXuBu TV",
+            "version": "1.0.13",
+            "packageName": "app.luxubu",
+            "description": "Đã tải lên bằng Tool CMS",
+            "icon": "https://img.icons8.com/color/512/android-os.png",
+            "downloadUrl": "https://github.com/thanhtv2026/ThanhADB/releases/download/Thanh/app.luxubu_v1.0.13.apk"
+        },
+        {
             "title": "YouTube",
             "version": "1.0.8",
             "packageName": "com.google.android.youtube.tv",
