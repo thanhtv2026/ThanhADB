@@ -25,14 +25,6 @@
             "downloadUrl": "https://github.com/thanhtv2026/ThanhADB/releases/download/Thanh/Vietplaytv_.Nghenhin24h._v2.5.apk"
         },
         {
-            "title": "Đông Anh Store",
-            "version": "25.3.2",
-            "packageName": "com.donganh.appstore",
-            "description": "Đã tải lên bằng Tool CMS",
-            "icon": "https://img.icons8.com/color/512/android-os.png",
-            "downloadUrl": "https://github.com/thanhtv2026/ThanhADB/releases/download/Thanh/Appstore_.apk"
-        },
-        {
             "title": "Xem TV365",
             "version": "V3.0 ( 30.06.2026 )",
             "packageName": "com.tvonline.hdtv",
