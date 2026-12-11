@@ -1,6 +1,14 @@
 {
     "TRUYỀN HÌNH": [
         {
+            "title": "TS Tube thay ban tizen",
+            "version": "26.04.01017",
+            "packageName": "com.google.android.youtube.tv",
+            "description": "Đã tải lên bằng Tool CMS",
+            "icon": "https://img.icons8.com/color/512/android-os.png",
+            "downloadUrl": "https://github.com/thanhtv2026/ThanhADB/releases/download/Thanh/TSTubeYouTubeTV.apk"
+        },
+        {
             "title": "TS Tube",
             "version": "26.04.01017",
             "packageName": "tss.t.youtube.tv",
