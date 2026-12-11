@@ -1,6 +1,14 @@
 {
     "TRUYỀN HÌNH": [
         {
+            "title": "Kienplayer",
+            "version": "1.2.5",
+            "packageName": "com.kienplayer.tv",
+            "description": "Đã tải lên bằng Tool CMS",
+            "icon": "https://img.icons8.com/color/512/android-os.png",
+            "downloadUrl": "https://github.com/thanhtv2026/ThanhADB/releases/download/Thanh/Tv_.Kienplayer._v1.2.5.apk"
+        },
+        {
             "title": "LuXuBu TV",
             "version": "1.0.13",
             "packageName": "app.luxubu",
