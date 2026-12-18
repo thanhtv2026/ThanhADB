@@ -1,14 +1,6 @@
 {
     "TRUYỀN HÌNH": [
         {
-            "title": "app-tv-debug",
-            "version": "1.0",
-            "packageName": "com.baostore.10e60c",
-            "description": "Đã tải lên bằng Tool CMS",
-            "icon": "https://img.icons8.com/color/512/android-os.png",
-            "downloadUrl": "https://github.com/thanhtv2026/ThanhADB/releases/download/Thanh/app-tv-debug.apk"
-        },
-        {
             "title": "TVQ8",
             "version": "1.0.11",
             "packageName": "com.apptv.vttv",
