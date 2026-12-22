@@ -1,6 +1,14 @@
 {
     "TRUYỀN HÌNH": [
         {
+            "title": "KHO APP",
+            "version": "1.4.0",
+            "packageName": "com.nht.khoapp",
+            "description": "Đã tải lên bằng Tool CMS",
+            "icon": "https://img.icons8.com/color/512/android-os.png",
+            "downloadUrl": "https://github.com/thanhtv2026/ThanhADB/releases/download/Thanh/khoapp.apk"
+        },
+        {
             "title": "XemTV365",
             "version": "2.0",
             "packageName": "com.tvonline.hdtv",
