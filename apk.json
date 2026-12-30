@@ -1,6 +1,14 @@
 {
     "TRUYỀN HÌNH": [
         {
+            "title": "TS Tube",
+            "version": "26.04.01021",
+            "packageName": "com.google.android.youtube.tv",
+            "description": "Đã tải lên bằng Tool CMS",
+            "icon": "https://img.icons8.com/color/512/android-os.png",
+            "downloadUrl": "https://github.com/thanhtv2026/ThanhADB/releases/download/Thanh/TvYoutube_ts.apk"
+        },
+        {
             "title": "KHO APP",
             "version": "1.4.0",
             "packageName": "com.nht.khoapp",
