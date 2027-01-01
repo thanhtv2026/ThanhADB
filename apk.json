@@ -1,14 +1,6 @@
 {
     "TRUYỀN HÌNH": [
         {
-            "title": "HH3d",
-            "version": "1.0.9",
-            "packageName": "com.maixuanninh.apptv",
-            "description": "Đã tải lên bằng Tool CMS",
-            "icon": "https://img.icons8.com/color/512/android-os.png",
-            "downloadUrl": "https://github.com/thanhtv2026/ThanhADB/releases/download/Thanh/3dhh.apk"
-        },
-        {
             "title": "TVQ8kara",
             "version": "1.0.0",
             "packageName": "com.thanh.tvq8kara",
